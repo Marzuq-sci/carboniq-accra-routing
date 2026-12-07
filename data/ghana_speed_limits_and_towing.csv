@@ -1,0 +1,8 @@
+rule_code,category,max_speed_kmh,nrsa_tow_limit_min,legal_basis,enforcement_notes
+SCHOOL_MARKET_30,ROAD_ZONE,30,30,L.I. 2519 Reg. 211 (2026),Schools markets hospitals churches mosques playgrounds processions
+URBAN_50,ROAD_ZONE,50,30,L.I. 2519 Reg. 211 (2026),Urban town built-up and feeder roads
+HIGHWAY_90,ROAD_ZONE,90,60,L.I. 2519 Reg. 211 (2026),Primary highways outside built-up areas
+MOTORWAY_100,ROAD_ZONE,100,60,L.I. 2519 Reg. 211 (2026),Motorways unless lower posted limit applies
+EV_RIDEHAIL_CAR,VEHICLE_CAP,100,30,Act 1153 / L.I. 2519,Private / ride-hail EV sedan (Uber/Bolt/Yango)
+BUS_TROTRO,VEHICLE_CAP,80,30,Act 1153 / L.I. 2519,Commercial buses and trotros (SmartTransyt EV)
+TRUCK_LOADED,VEHICLE_CAP,75,60,Act 1153 / L.I. 2519,Loaded waste / cargo truck

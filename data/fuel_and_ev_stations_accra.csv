@@ -1,0 +1,9 @@
+station_id,station_name,corridor_node,station_type,power_kw,connectors,ecg_feeder,data_provenance
+ST_01,IJANU 60kW DC Fast (Dizengoff),Kaneshie_Abossey,PUBLIC_EV_DC,60,CCS2|GB/T,ECG_WEST_MALLAM,ENERGY_COMMISSION_GH
+ST_02,POBAD Station (A&C Mall),Okponglo,PUBLIC_EV_AC,22,Type2|CCS2,ECG_NORTH_N4,ENERGY_COMMISSION_GH
+ST_03,TotalEnergies Liberation Rd,Circle_Neoplan,FUEL_EV_COLOC,22,Type2|Fuel,ECG_CENTRAL,ENERGY_COMMISSION_GH
+ST_04,Palace Mall Spintex,Tema_Harbour,PUBLIC_EV_AC,22,Type2,ECG_EAST_SPINTEX,ENERGY_COMMISSION_GH
+ST_05,Kempinski Ministries,Circle_Neoplan,PUBLIC_EV_AC,22,Type2,ECG_CENTRAL,ENERGY_COMMISSION_GH
+ST_06,Kofa Swap & Go Metro (33 Nodes),Circle_Neoplan,BATTERY_SWAP,2,Kore2_Swap,MULTI_FEEDER,KOFA_GHANA_2026
+ST_07,GOIL Circle Neoplan Anchor (Prop),Circle_Neoplan,PROPOSED_HUB,120,CCS2|GB/T,ECG_CENTRAL,Q_ENERGIC_CANDIDATE
+ST_08,Madina Zongo Jct Hub (Prop),Madina,PROPOSED_HUB,120,CCS2|GB/T|Swap,ECG_NORTH_N4,Q_ENERGIC_CANDIDATE

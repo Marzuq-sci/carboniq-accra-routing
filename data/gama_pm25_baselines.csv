@@ -1,0 +1,4 @@
+zone_class,corridor_examples,median_pm25_ug_m3,peak_pm25_ug_m3,coastal_rh_pct_range,data_provenance
+TRAFFIC_HOTSPOT,Okponglo|Circle_Neoplan|Kaneshie,54.90,120.0,75-90,GAMA_EMPIRICAL_BASELINE
+COMMERCIAL_INTERCHANGE,Achimota|Tema_Ashaiman|Lapaz,34.26,86.0,75-90,GAMA_EMPIRICAL_BASELINE
+RESIDENTIAL_BYPASS,Haatso|East_Legon_Inner,16.75,32.0,75-90,GAMA_EMPIRICAL_BASELINE

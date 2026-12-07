@@ -1,0 +1,21 @@
+edge_id,police_checkpoints,pedestrian_crossings,stop_signs,banned_next_edge_id,turn_restriction_type,restriction_reason,data_provenance
+0,2,5,3,-1,NONE,Urban arterial friction,CALIBRATED_SYNTHETIC
+1,2,6,4,-1,NONE,Liberation Rd signalized intersections,CALIBRATED_SYNTHETIC
+2,2,7,3,-1,NONE,Nsawam Rd Neoplan-Achimota corridor,CALIBRATED_SYNTHETIC
+3,3,8,4,-1,NONE,N6 highway checkpoints and town crossings,CALIBRATED_SYNTHETIC
+4,2,4,2,-1,NONE,Motorway / Spintex corridor checkpoints,CALIBRATED_SYNTHETIC
+5,2,6,4,-1,NONE,Tema-Ashaiman urban commercial stretch,CALIBRATED_SYNTHETIC
+6,2,4,2,-1,NONE,Akosombo Rd peri-urban checkpoints,CALIBRATED_SYNTHETIC
+7,1,5,2,-1,NONE,Okponglo-Madina N4 commercial crossings,CALIBRATED_SYNTHETIC
+8,0,2,1,-1,NONE,Madina-Haatso residential bypass,CALIBRATED_SYNTHETIC
+9,0,3,2,-1,NONE,Haatso-Achimota residential bypass,CALIBRATED_SYNTHETIC
+10,2,4,2,-1,NONE,Achimota-Pokuase-Adjen Kotoku highway,CALIBRATED_SYNTHETIC
+11,1,4,2,-1,NONE,Kaneshie-Lapaz-Achimota connector,CALIBRATED_SYNTHETIC
+12,0,2,1,13,NO_UTURN,Signed No-U-Turn at divided carriageway median (Legon),CALIBRATED_SYNTHETIC
+13,0,2,1,-1,NONE,Post-median segment toward Achimota,CALIBRATED_SYNTHETIC
+14,0,6,4,-1,NONE,School/market cut with 66.7 km/h speeding and 68m tow ETA,CALIBRATED_SYNTHETIC
+15,2,5,3,-1,NONE,N4 Madina-Okponglo diesel hotspot arterial,CALIBRATED_SYNTHETIC
+16,2,5,2,-1,NONE,Okponglo-Achimota congested arterial,CALIBRATED_SYNTHETIC
+17,0,0,0,-1,NONE,Dedicated standard-gauge rail right-of-way,GRDA_2025_2026
+18,0,0,0,-1,NONE,Dedicated narrow-gauge rail right-of-way,GRDA_GRCL_2026
+19,0,0,0,-1,NONE,Eastern rail corridor right-of-way (inactive),GRDA_MAY_2026
