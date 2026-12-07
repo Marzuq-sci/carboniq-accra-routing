@@ -1,0 +1,52 @@
+{
+  "bbox": {
+    "north": 5.715,
+    "south": 5.545,
+    "east": -0.13,
+    "west": -0.3
+  },
+  "osm_nodes": 31162,
+  "osm_edges": 80387,
+  "osm_overspeed_tags_count": 4194,
+  "pois": {
+    "fuel_and_ev": 344,
+    "crossings_and_signals": 84,
+    "stop_signs": 1,
+    "car_repair_hubs": 148
+  },
+  "gtfs": {
+    "stops": 4171,
+    "routes": 277,
+    "trips": 554
+  },
+  "zenodo_11509913": {
+    "BC_Har.csv": {
+      "rows": 150188,
+      "col": "bc.har",
+      "mean": 9.183,
+      "median": 8.481,
+      "max": 47.574
+    },
+    "BC_Non-Har.csv": {
+      "rows": 150188,
+      "col": "bc.nhar",
+      "mean": 2.969,
+      "median": 2.743,
+      "max": 29.435
+    },
+    "PM_Har.csv": {
+      "rows": 150188,
+      "col": "pm.har",
+      "mean": 79.152,
+      "median": 79.152,
+      "max": 79.152
+    },
+    "PM_Non-Har.csv": {
+      "rows": 150188,
+      "col": "pm.nhar",
+      "mean": 15.412,
+      "median": 15.245,
+      "max": 36.161
+    }
+  }
+}
